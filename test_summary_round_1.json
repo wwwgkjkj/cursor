@@ -1,0 +1,17 @@
+{
+  "round": 1,
+  "startTime": "0.297813",
+  "endTime": "0.298264",
+  "duration": "0.000451",
+  "stats": {
+    "totalPages": 0,
+    "totalCases": 0,
+    "passedCases": 0,
+    "failedCases": 0,
+    "blockedCases": 1,
+    "bugs": [],
+    "testResults": []
+  },
+  "date": 46006,
+  "passRate": 0
+}
